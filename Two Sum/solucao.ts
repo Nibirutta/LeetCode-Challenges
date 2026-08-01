@@ -1,3 +1,6 @@
+// Execução -> 2ms, Melhor que -> 73%
+// Memória -> 58.73mb, Melhor que -> 11%
+
 const vetorDeNumeros: number[] = [2, 7, 11, 15];
 const numeroAlvo: number = 9;
 
@@ -21,6 +24,8 @@ function somaDois(vetorDeNumeros: number[], numeroAlvo: number): number[] {
     // Coloca o numero atual no mapa de numeros comparados, armazenado sua posição no vetor como valor
     mapaDeNumeros.set(num, posicao);
   });
+
+  console.log(resultado);
 
   return resultado;
 };
