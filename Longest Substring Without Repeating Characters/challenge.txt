@@ -1,0 +1,24 @@
+Given a string s, find the length of the longest substring that does not contain repeated characters.
+
+Example 1:
+
+Input: s = "abcabcbb"
+Output: 3
+Explanation: The answer is "abc" or "cab", because both have a length equal to 3.
+
+Example 2:
+
+Input: s = "bbbbb"
+Output: 1
+Explanation: The answer is "b", because its length is equal to 1.
+
+Example 3:
+
+Input: s = "pwwkew"
+Output: 3
+Explanation: The answer is "wke", with a length equal to 3. Be careful, because "pwke" is a string subsequence, not a substring.
+
+Constraints:
+
+0 <= s.length <= 5 * 10^4
+s consists in english letters, digits, symbols and empty spaces.

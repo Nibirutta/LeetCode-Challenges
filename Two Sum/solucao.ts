@@ -1,5 +1,5 @@
 // Execução -> 2ms, Melhor que -> 73%
-// Memória -> 58.73mb, Melhor que -> 11%
+// Memória -> 58.73MB, Melhor que -> 11%
 
 const vetorDeNumeros: number[] = [2, 7, 11, 15];
 const numeroAlvo: number = 9;

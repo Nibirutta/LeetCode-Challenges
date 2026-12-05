@@ -1,5 +1,5 @@
 // Runtime -> 2ms, Beats -> 91%
-// Memory -> 62.30mb, Beats -> 47%
+// Memory -> 62.30MB, Beats -> 47%
 
 class ListNode {
   val: number;

@@ -1,5 +1,5 @@
 // Execução -> 2ms, Melhor que -> 91%
-// Memória -> 62.30mb, Melhor que -> 47%
+// Memória -> 62.30MB, Melhor que -> 47%
 
 class ListaEncadeada {
   val: number;

@@ -1,5 +1,5 @@
 // Runtime -> 2ms, Beats -> 73%
-// Memory -> 58.73mb, Beats -> 11%
+// Memory -> 58.73MB, Beats -> 11%
 
 const nums: number[] = [2, 7, 11, 15];
 const target: number = 9;

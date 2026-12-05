@@ -1,0 +1,24 @@
+Dada uma string s, encontre o comprimento da maior substring sem caracteres repetidos.
+
+Exemplo 1:
+
+Entrada: s = "abcabcbb"
+Saída: 3
+Explicação: a resposta é "abc", com comprimento igual a 3.
+
+Exemplo 2:
+
+Entrada: s = "bbbbb"
+Saída: 1
+Explicação: a resposta é "b", com comprimento igual a 1.
+
+Exemplo 3:
+
+Entrada: s = "pwwkew"
+Saída: 3
+Explicação: a resposta é "wke", com comprimento igual a 3. Observe que "pwke" é uma subsequência e não uma substring.
+
+Restrições:
+
+0 <= s.length <= 5 * 10^4
+s consiste em letras inglesas, dígitos, símbolos e espaços.
