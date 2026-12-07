@@ -1,36 +1,40 @@
-// Runtime -> 902ms, Beats -> 15%
-// Memory -> 72MB, Beats -> 17%
+// Runtime -> 31ms, Beats -> 93% - RUNTIME OPTIMIZED
+// Memory -> 68MB, Beats -> 37%
 
 const testCase1 = "abcabcbb";
 const testCase2 = "bbbbb";
 const testCase3 = "pwwkew";
 
 function lengthOfLongestSubstring(s: string): number {
-  // Create a map to store each character
-  const lettersMap: Map<string, number> = new Map();
-  let result: number = 0
+  // Create a map to store each character and its position
+  const charMap: Map<string, number> = new Map();
 
-  // Loop through the string to check each character
-  // If a repetition occurs, move i back to next character after the repeated char
-  for (let i = 0; i < s.length; i++) {
-    const char = s[i];
+  // Create a left pointer to slide through the string
+  let left: number = 0;
+  let result: number = 0;
 
-    if (lettersMap.has(char)) {
-      i = lettersMap.get(char) as number;
+  // Loop through the string and check for repeated characters
+  for (let right = 0; right < s.length; right++) {
+    const char = s[right];
+    
+    // If a repetition occurs, move the left pointer to the position right after the repeated character
+    if (charMap.has(char)) {
+      const foundCharPosition = charMap.get(char);
 
-      // Erase the entire array to start a new count from the next char position after the repeated char
-      lettersMap.clear();
-    } else {
-      lettersMap.set(char, i);
-
-      // If the map's size is greater than result, then store its value in result
-      if (lettersMap.size > result) {
-        result = lettersMap.size;
+      if (foundCharPosition !== undefined) {
+        // The left pointer cannot move back to a previous position.
+        // Because of that, use Math.max to get the greater value
+        left = Math.max(left, foundCharPosition + 1);
       }
     }
-  }
 
-  console.log(result);
+    // There is no longer a need to clear the map. 
+    // Just update the character's position if it is already stored.
+    charMap.set(char, right);
+
+    // Store only the length of the longest substring found so far
+    result = Math.max(result, right - left + 1);
+  }
 
   return result;
 };
